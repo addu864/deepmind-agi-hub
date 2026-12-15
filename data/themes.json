@@ -1,0 +1,237 @@
+{
+ "_note": "Six colour-coded themes. subThemes[].items gives display order; every item also carries theme/subTheme in items.json.",
+ "themes": [
+  {
+   "id": "tech",
+   "name": "Tech and Intelligence",
+   "code": "TI",
+   "color": "#22d3ee",
+   "description": "How machines learn, plan and see the world: game-playing agents, giant language models, world simulators, robots and the toolkits behind them.",
+   "subThemes": [
+    {
+     "name": "Learning from experience",
+     "items": [
+      "dqn",
+      "alphago",
+      "agz",
+      "alphazero",
+      "muzero",
+      "xland"
+     ]
+    },
+    {
+     "name": "Foundation models",
+     "items": [
+      "chinchilla",
+      "gemini25",
+      "gemma3",
+      "veo",
+      "gemini3",
+      "nanobanana",
+      "lyria3",
+      "gemma4",
+      "gemini35",
+      "gemini4"
+     ]
+    },
+    {
+     "name": "World models and agents",
+     "items": [
+      "gato",
+      "dreamerv3",
+      "sima",
+      "sima2",
+      "genie3",
+      "genie4",
+      "gemrob",
+      "gemrob25"
+     ]
+    },
+    {
+     "name": "Tools and infrastructure",
+     "items": [
+      "mujoco",
+      "dmcontrol",
+      "acme",
+      "haiku",
+      "optax",
+      "openspiel",
+      "penzai",
+      "lab",
+      "gemmalib"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sci",
+   "name": "Science",
+   "code": "SC",
+   "color": "#34f5a5",
+   "description": "AI as a lab partner: folding proteins, forecasting weather, proving maths and inventing algorithms.",
+   "subThemes": [
+    {
+     "name": "Life sciences",
+     "items": [
+      "af2",
+      "af3",
+      "alphagenome",
+      "kinome",
+      "cellgemma"
+     ]
+    },
+    {
+     "name": "Earth and weather",
+     "items": [
+      "graphcast",
+      "cyclone",
+      "weathernext"
+     ]
+    },
+    {
+     "name": "Maths and algorithms",
+     "items": [
+      "alphatensor",
+      "alphageometry",
+      "alphaproof",
+      "imogold",
+      "alphaevolve",
+      "alphaevolve1y",
+      "deepthink"
+     ]
+    },
+    {
+     "name": "AI scientists",
+     "items": [
+      "coscientist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "agi",
+   "name": "AGI Vision",
+   "code": "AV",
+   "color": "#a78bfa",
+   "description": "Big-picture ideas about what general intelligence is, how it might arrive and where it could lead.",
+   "subThemes": [
+    {
+     "name": "Definitions and levels",
+     "items": [
+      "universal",
+      "levels",
+      "rewardenough"
+     ]
+    },
+    {
+     "name": "Paths to AGI and ASI",
+     "items": [
+      "era",
+      "distributional",
+      "agi2asi",
+      "hassabis"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "safe",
+   "name": "Safety and Governance",
+   "code": "SG",
+   "color": "#ff6b6b",
+   "description": "Keeping powerful AI safe, testable and accountable: alignment, evaluations, safeguards and rules.",
+   "subThemes": [
+    {
+     "name": "Alignment and control",
+     "items": [
+      "gridworlds",
+      "alignment",
+      "cot",
+      "controlroadmap",
+      "agisafety"
+     ]
+    },
+    {
+     "name": "Evaluations and risks",
+     "items": [
+      "dangerous",
+      "sociotechnical",
+      "persuasion",
+      "manipulation",
+      "ethicalrisks"
+     ]
+    },
+    {
+     "name": "Governance and policy",
+     "items": [
+      "fsf",
+      "intl"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "soc",
+   "name": "Society and Cooperation",
+   "code": "SO",
+   "color": "#ff5fd2",
+   "description": "How people and AIs live, argue and cooperate together: cooperative AI, deliberation, ethics and shared benefit.",
+   "subThemes": [
+    {
+     "name": "Cooperative AI",
+     "items": [
+      "coopai_open",
+      "coopai_nature",
+      "concordia",
+      "meltingpot"
+     ]
+    },
+    {
+     "name": "Deliberation and democracy",
+     "items": [
+      "habermas",
+      "democratic_ai"
+     ]
+    },
+    {
+     "name": "Ethics and global benefit",
+     "items": [
+      "ethicsassist",
+      "globalbenefit",
+      "utopianism",
+      "institute"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eco",
+   "name": "Economics and Work",
+   "code": "EW",
+   "color": "#ffc233",
+   "description": "What AI means for jobs, wages and the economy, and how to share the gains.",
+   "subThemes": [
+    {
+     "name": "Future of work",
+     "items": [
+      "whatwork",
+      "retrain"
+     ]
+    },
+    {
+     "name": "Economic policy",
+     "items": [
+      "econpolicy",
+      "econintel"
+     ]
+    },
+    {
+     "name": "Agent economies",
+     "items": [
+      "virtualecon"
+     ]
+    }
+   ]
+  }
+ ]
+}

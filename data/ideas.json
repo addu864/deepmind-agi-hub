@@ -1,0 +1,524 @@
+{
+  "_note": "Key-idea panels on the Overview page. Text transcribed from the research hub canvas. 'visual.caveat' marks illustrative visuals. Do not invent numbers: every figure must come from the linked source.",
+  "hero": {
+    "eyebrow": "A field guide to AGI and ASI",
+    "title": "What happens when machines become as general as we are, and then keep going?",
+    "lede": "Google DeepMind is researching that question in the open: how AGI is measured, how it might become ASI, what it does to work and economies, and how to keep it safe. Here are ten of the big ideas, each with a picture, a short note and its source.",
+    "definitions": [
+      {
+        "label": "AGI, in DeepMind's words",
+        "quote": "AI that's at least as capable as humans at most cognitive tasks.",
+        "source": "DeepMind blog, Taking a responsible path to AGI",
+        "url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi/"
+      },
+      {
+        "label": "ASI, in DeepMind's words",
+        "quote": "A system that is more intelligent and cognitively capable than large organizations of humans.",
+        "source": "From AGI to ASI (arXiv 2606.12683)",
+        "url": "https://arxiv.org/abs/2606.12683"
+      }
+    ]
+  },
+  "panels": [
+    {
+      "n": "01",
+      "eyebrow": "Measuring AGI",
+      "title": "A ladder for AGI: how good, and how general?",
+      "color": "#a78bfa",
+      "itemId": "levels",
+      "visual": {
+        "type": "ladder",
+        "levels": [
+          [
+            "Emerging",
+            "equal to or somewhat better than an unskilled human",
+            "#22d3ee"
+          ],
+          [
+            "Competent",
+            "at least 50th percentile of skilled adults",
+            "#5eead4"
+          ],
+          [
+            "Expert",
+            "at least 90th percentile",
+            "#a78bfa"
+          ],
+          [
+            "Exceptional",
+            "at least 99th percentile",
+            "#ff5fd2"
+          ],
+          [
+            "Superhuman",
+            "outperforms 100% of humans",
+            "#ffc233"
+          ]
+        ],
+        "footnote": "Each step is measured against skilled adult humans, task by task"
+      },
+      "body": "DeepMind researchers rate AI on two axes, performance and generality, in five levels from Emerging to Superhuman. Narrow systems such as AlphaFold and AlphaZero already sit on the top rung; the hard climb is doing it across the board. The ladder gives everyone a shared vocabulary for “how close are we?”",
+      "tags": [
+        [
+          "Framework",
+          "agi"
+        ],
+        [
+          "Measuring progress",
+          "agi"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv: Levels of AGI",
+          "https://arxiv.org/abs/2311.02462"
+        ]
+      ]
+    },
+    {
+      "n": "02",
+      "eyebrow": "From AGI to superintelligence",
+      "title": "Four ways to superintelligence",
+      "color": "#ff5fd2",
+      "itemId": "agi2asi",
+      "visual": {
+        "type": "paths",
+        "paths": [
+          [
+            "Scaling AGI",
+            "#22d3ee"
+          ],
+          [
+            "AI paradigm shifts",
+            "#a78bfa"
+          ],
+          [
+            "Multi-agent collectives",
+            "#ffc233"
+          ],
+          [
+            "Recursive improvement",
+            "#ff5fd2"
+          ]
+        ]
+      },
+      "body": "The report “From AGI to ASI” looks past human-level and maps four possible pathways: scaling AGI, AI paradigm shifts, ASI emerging from large multi-agent collectives, and recursive improvement. The authors note that the pathways are not mutually exclusive and may happen in parallel. They also list the frictions and bottlenecks that could slow each one.",
+      "tags": [
+        [
+          "Superintelligence",
+          "agi"
+        ],
+        [
+          "Forecasting",
+          "agi"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv: From AGI to ASI",
+          "https://arxiv.org/abs/2606.12683"
+        ]
+      ]
+    },
+    {
+      "n": "03",
+      "eyebrow": "Intelligence as a team sport",
+      "title": "Mosaic intelligence: organisations outperform individuals",
+      "color": "#34f5a5",
+      "itemId": "econintel",
+      "visual": {
+        "type": "radar",
+        "axes": [
+          "Maths",
+          "Verbal",
+          "Science",
+          "Patterns",
+          "Culture",
+          "Economics"
+        ],
+        "team": [
+          0.9,
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.9
+        ],
+        "specialists": [
+          [
+            [
+              0.9,
+              0.3,
+              0.4,
+              0.2,
+              0.5,
+              0.3
+            ],
+            "#22d3ee"
+          ],
+          [
+            [
+              0.3,
+              0.8,
+              0.2,
+              0.9,
+              0.3,
+              0.4
+            ],
+            "#ff5fd2"
+          ],
+          [
+            [
+              0.2,
+              0.3,
+              0.9,
+              0.4,
+              0.8,
+              0.85
+            ],
+            "#ffc233"
+          ]
+        ],
+        "legend": [
+          "Cyan, pink, gold: three jagged specialists",
+          "Green outline: the team that matches each person to their strength"
+        ],
+        "caveat": "Illustrative sketch, not the essay's data"
+      },
+      "body": "People are “jagged”: strong in some skills, weak in others. Organisations fill in the gaps by combining complementary specialists. The DeepMind Institute essay calls this mosaic intelligence and says it “outperforms every individual in it.” In their quiz of 100 people across six domains, pairs chosen to complement each other beat random pairs by 32%. Competence sets the level, but coordination sets the scale.",
+      "tags": [
+        [
+          "Economics",
+          "eco"
+        ],
+        [
+          "Coordination",
+          "eco"
+        ],
+        [
+          "Multi-agent",
+          "agi"
+        ]
+      ],
+      "sources": [
+        [
+          "DeepMind Institute essay: The Economics of Intelligence",
+          "https://institute.deepmind.com/essays/the-economics-of-intelligence/"
+        ]
+      ]
+    },
+    {
+      "n": "04",
+      "eyebrow": "The human side",
+      "title": "Why do people work? The survey",
+      "color": "#ffc233",
+      "itemId": "whatwork",
+      "visual": {
+        "type": "bars",
+        "heading": "Share of surveyed workers by what motivates them",
+        "bars": [
+          [
+            "Intrinsically motivated",
+            33,
+            "about one third",
+            "#ffc233"
+          ],
+          [
+            "Transactional (the paycheque)",
+            26,
+            "",
+            "#22d3ee"
+          ],
+          [
+            "Community-oriented",
+            23,
+            "",
+            "#34f5a5"
+          ],
+          [
+            "Status-driven",
+            17,
+            "",
+            "#ff5fd2"
+          ]
+        ],
+        "donut": {
+          "fraction": 0.2,
+          "text": "About <b>1 in 5</b> in the US, UK and Denmark said they would keep working even if offered 100-120% of their salary as guaranteed income."
+        }
+      },
+      "body": "If AGI automates more jobs, what do people lose besides income? The DeepMind Institute essay on the value of work surveyed workers in the UK, US, Denmark and India and found four broad types of motivation. Intrinsic reasons are the largest group, so purpose and meaning matter next to pay. (The India sample was online-only, so read it with care. Shares are rounded and come from the essay's text.)",
+      "tags": [
+        [
+          "Future of work",
+          "soc"
+        ],
+        [
+          "Wellbeing",
+          "soc"
+        ]
+      ],
+      "sources": [
+        [
+          "DeepMind Institute essay: What is work for?",
+          "https://institute.deepmind.com/essays/what-is-work-for-human-wellbeing-and-the-value-of-work-in-the-agi-era/"
+        ]
+      ]
+    },
+    {
+      "n": "05",
+      "eyebrow": "When agents trade with agents",
+      "title": "The sandbox economy: two questions that shape it",
+      "color": "#22d3ee",
+      "itemId": "virtualecon",
+      "visual": {
+        "type": "grid2x2",
+        "xAxis": [
+          "Origin",
+          "Emergent",
+          "Intentional"
+        ],
+        "yAxis": [
+          "Boundary",
+          "Permeable",
+          "Impermeable"
+        ],
+        "cells": [
+          [
+            "Emergent + permeable",
+            "#22d3ee",
+            true
+          ],
+          [
+            "Intentional + permeable",
+            "#a78bfa",
+            false
+          ],
+          [
+            "Emergent + impermeable",
+            "#34f5a5",
+            false
+          ],
+          [
+            "Intentional + impermeable",
+            "#ff5fd2",
+            false
+          ]
+        ],
+        "footnote": "Highlighted: where the paper says we are heading"
+      },
+      "body": "Autonomous AI agents are starting to transact and coordinate faster than humans can oversee. A DeepMind paper proposes the “sandbox economy” as a way to study this, along two dimensions: whether it emerges or is designed, and whether it is walled off from the human economy or open to it. The authors say today's trajectory points to a spontaneously emerging, highly permeable agent economy, and argue for designing steerable markets on purpose.",
+      "tags": [
+        [
+          "Agent economies",
+          "eco"
+        ],
+        [
+          "Governance",
+          "eco"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv: Virtual Agent Economies",
+          "https://arxiv.org/abs/2509.10147"
+        ]
+      ]
+    },
+    {
+      "n": "06",
+      "eyebrow": "How AI will learn next",
+      "title": "The Era of Experience",
+      "color": "#22d3ee",
+      "itemId": "era",
+      "visual": {
+        "type": "loop",
+        "left": "Learning from human data",
+        "leftNote": "text people already wrote",
+        "right": "Learning from experience",
+        "out": "action",
+        "back": "observation + reward",
+        "note": "a long stream, not short chats"
+      },
+      "body": "David Silver and Richard Sutton argue that AI built on human-written data is hitting a ceiling. Their claim: “a new generation of agents will acquire superhuman capabilities by learning predominantly from experience,” with long streams of interaction and rewards grounded in the world itself, not in human judgements.",
+      "tags": [
+        [
+          "Learning from experience",
+          "tech"
+        ],
+        [
+          "Reinforcement learning",
+          "tech"
+        ]
+      ],
+      "sources": [
+        [
+          "Paper: Welcome to the Era of Experience",
+          "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf"
+        ]
+      ]
+    },
+    {
+      "n": "07",
+      "eyebrow": "Simulating reality",
+      "title": "World models: type a place, step inside",
+      "color": "#a78bfa",
+      "itemId": "genie4",
+      "visual": {
+        "type": "world",
+        "prompt": "Prompt: \"a neon desert at dusk\" (an example)",
+        "footnote": "Genie 3 renders such worlds in real time at 720p and 24 frames per second"
+      },
+      "body": "A world model learns how a place behaves, so you can explore it instead of just watching a video. Genie 3 turns a text prompt into an interactive world you can move through in real time. Genie 4 adds generated music, sounds and talking characters. DeepMind says understanding and simulating the world is crucial for building AGI.",
+      "tags": [
+        [
+          "World models",
+          "tech"
+        ],
+        [
+          "Agents",
+          "tech"
+        ]
+      ],
+      "sources": [
+        [
+          "Genie 3 blog",
+          "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+        ],
+        [
+          "Genie 4 blog",
+          "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+        ]
+      ]
+    },
+    {
+      "n": "08",
+      "eyebrow": "AI as a lab partner",
+      "title": "AlphaFold: five years of folding the world",
+      "color": "#34f5a5",
+      "itemId": "af2",
+      "visual": {
+        "type": "fold",
+        "stats": [
+          [
+            "200M+",
+            "protein structures predicted"
+          ],
+          [
+            "3M+",
+            "researchers using it"
+          ],
+          [
+            "190+",
+            "countries"
+          ]
+        ],
+        "caveat": "The folding animation is a schematic, not real data"
+      },
+      "body": "Proteins fold into 3D shapes that decide what they do, and working those shapes out used to take years of lab work. DeepMind's five-year look-back on AlphaFold reports more than 200 million predicted structures, used by over 3 million researchers in more than 190 countries. The 2024 Nobel Prize in Chemistry recognised the work. (The folding animation is a schematic, not real data.)",
+      "tags": [
+        [
+          "AI for science",
+          "sci"
+        ],
+        [
+          "Biology",
+          "sci"
+        ]
+      ],
+      "sources": [
+        [
+          "DeepMind blog: AlphaFold, five years of impact",
+          "https://deepmind.google/blog/alphafold-five-years-of-impact/"
+        ]
+      ]
+    },
+    {
+      "n": "09",
+      "eyebrow": "AI that brings people together",
+      "title": "The Habermas Machine: finding common ground",
+      "color": "#ff5fd2",
+      "itemId": "habermas",
+      "visual": {
+        "type": "converge",
+        "center": "Group statement",
+        "footnote": "Many views in, one statement the group can accept"
+      },
+      "body": "Not every use of AI is about being smarter. DeepMind trained an AI mediator that reads people's opinions and writes a group statement. Across 5,734 participants, its statements were preferred to those written by human mediators. It is an example of AI strengthening human conversation, a theme DeepMind calls cooperative AI.",
+      "tags": [
+        [
+          "Cooperative AI",
+          "soc"
+        ],
+        [
+          "Democracy",
+          "soc"
+        ]
+      ],
+      "sources": [
+        [
+          "DeepMind publication page",
+          "https://deepmind.google/research/publications/65220/"
+        ]
+      ]
+    },
+    {
+      "n": "10",
+      "eyebrow": "Building it carefully",
+      "title": "The safety approach: four kinds of risk",
+      "color": "#ff6b6b",
+      "itemId": "agisafety",
+      "visual": {
+        "type": "risks",
+        "tiles": [
+          [
+            "Misuse",
+            "Someone uses AI to cause harm",
+            true,
+            "#ff6b6b"
+          ],
+          [
+            "Misalignment",
+            "AI pursues goals that drift from ours",
+            true,
+            "#ff5fd2"
+          ],
+          [
+            "Accidents",
+            "Harm without anyone intending it",
+            false,
+            "#ffc233"
+          ],
+          [
+            "Structural risks",
+            "Harms from how many actors and systems interact",
+            false,
+            "#a78bfa"
+          ]
+        ],
+        "caveat": "Tile descriptions are plain-language glosses"
+      },
+      "body": "DeepMind's approach to technical AGI safety sorts the risks into four areas: misuse, misalignment, accidents and structural risks, with a deeper focus on misuse and misalignment. The plan layers defences, such as stopping bad actors from getting dangerous capabilities and keeping AI goals aligned with ours, so no single safeguard has to hold alone. (The one-line descriptions on the tiles are plain-language glosses.)",
+      "tags": [
+        [
+          "AGI safety",
+          "safe"
+        ],
+        [
+          "Security",
+          "safe"
+        ]
+      ],
+      "sources": [
+        [
+          "arXiv: An Approach to Technical AGI Safety and Security",
+          "https://arxiv.org/abs/2504.01849"
+        ],
+        [
+          "Blog: Taking a responsible path to AGI",
+          "https://deepmind.google/blog/taking-a-responsible-path-to-agi/"
+        ]
+      ]
+    }
+  ]
+}

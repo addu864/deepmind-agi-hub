@@ -1,0 +1,125 @@
+{
+ "lastUpdated": "15 Dec 2026",
+ "newCutoff": "2026-08-01",
+ "categories": [
+  "Research & breakthroughs",
+  "AGI framing & safety",
+  "Models",
+  "Libraries & tools",
+  "Society, economics & policy"
+ ],
+ "yearGroups": [
+  "2026",
+  "2025",
+  "2024",
+  "2023",
+  "2022 and earlier",
+  "Ongoing (libraries)"
+ ],
+ "sorts": [
+  [
+   "kid",
+   "Kid-explainer potential"
+  ],
+  [
+   "imp",
+   "Co-evolution impact"
+  ],
+  [
+   "new",
+   "Newest first"
+  ],
+  [
+   "old",
+   "Oldest first"
+  ],
+  [
+   "az",
+   "Title A to Z"
+  ]
+ ],
+ "views": [
+  "Overview",
+  "Film and game pitch",
+  "AGI lens",
+  "Grouped by theme"
+ ],
+ "filmShortlist": [
+  {
+   "id": "dqn",
+   "reason": "Plants the idea that sits under almost everything else: an agent that learns from rewards by trying. The visuals are instant (Atari screens), the stakes are low, and the game idea doubles as the first interactive."
+  },
+  {
+   "id": "levels",
+   "reason": "Answers the question every child will ask first: what is AGI? The ladder of levels is easy to draw as a film, and it gives ADDU a spine to hang every later episode on."
+  },
+  {
+   "id": "genie3",
+   "reason": "Maximum wow: type a world, step inside. It connects naturally to Genie 4 and to world models as a path to AGI, and an interactive describe-a-world toy is feasible."
+  },
+  {
+   "id": "dreamerv3",
+   "reason": "Minecraft is already ADDU's world: an AI that dreams, then finds diamonds. A strong story arc (dream, practise, win) and a clear world-model lesson."
+  },
+  {
+   "id": "af2",
+   "reason": "The best proof that AI can help humanity: folding the origami of life. A hopeful, jargon-light story with a real Nobel Prize payoff."
+  }
+ ],
+ "eras": [
+  {
+   "id": "e1",
+   "heading": "2007 to 2019: Games, self-play and first definitions",
+   "from": 2000,
+   "to": 2019
+  },
+  {
+   "id": "e2",
+   "heading": "2020 to 2022: Folding proteins, going general, and cooperative AI",
+   "from": 2020,
+   "to": 2022
+  },
+  {
+   "id": "e3",
+   "heading": "2023 to 2024: AGI levels, maths, science and governance",
+   "from": 2023,
+   "to": 2024
+  },
+  {
+   "id": "e4",
+   "heading": "2025 to 2026: Agents, world models, economics and the road to ASI",
+   "from": 2025,
+   "to": 2026
+  }
+ ],
+ "pipeline": [
+  [
+   "Pick a film from Next up",
+   "Choose one idea at a time; the hook and game columns are the starting pitch."
+  ],
+  [
+   "Write the script and storyboard",
+   "Kid-level story, one big idea, one visual metaphor."
+  ],
+  [
+   "Build the interactive",
+   "Turn the game idea into a small shareable model."
+  ],
+  [
+   "Refresh this page",
+   "New DeepMind releases are added and the Last updated date changes."
+  ]
+ ],
+ "caveats": [
+  "Kid-explainer stars, hooks, game ideas and the 1 to 5 co-evolution impact scores with their reasons are editorial judgement, not DeepMind statements.",
+  "Libraries carry no dates because the repositories are living projects; this is the thinnest category for dated sources.",
+  "Science and ScienceDirect block automated checks, so those papers are not linked; open PDFs or DeepMind pages are used where possible.",
+  "Items dated 2026 were read directly from DeepMind, Google, DeepMind Institute, Nature and arXiv pages on 15 Dec 2026.",
+  "Habermas Machine links to DeepMind's publication page for the Science paper."
+ ],
+ "mindMap": {
+  "centre": "How humans and AI co-evolve best",
+  "howToRead": "Distance equals impact: the closer a node sits to the centre, the more it bears on how humans and AI co-evolve best (ring 5 is closest, ring 1 outermost). Colour is the theme; the spoke goes to its theme hub.",
+  "judgementNote": "Editorial judgement, not a DeepMind statement."
+ }
+}

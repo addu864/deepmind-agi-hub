@@ -1,0 +1,2014 @@
+{
+ "_note": "One object per item. theme = id from themes.json; subTheme must be one of that theme's subThemes. kidStars and impact (1-5) are editorial judgement, not DeepMind statements. date is YYYY, YYYY-MM or YYYY-MM-DD; empty string for living libraries.",
+ "items": [
+  {
+   "id": "dqn",
+   "title": "DQN: Human-level control through deep reinforcement learning",
+   "short": "DQN",
+   "date": "2015-02",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 2,
+   "impactReason": "Showed machines can learn skills from experience, the base for agents people will work alongside.",
+   "summary": "A computer learned to play dozens of Atari games from just the screen and the score, with nobody telling it the rules.",
+   "whyItMatters": "First clear proof that one learning method can pick up many different skills from raw experience: the seed of today's AI agents.",
+   "filmHook": "A robot that has never seen a video game picks up the joystick and, night after night, gets better than the humans.",
+   "gameIdea": "Train-a-Pixel-Pet: hand a tiny agent treats and bonks in a mini Breakout and watch its score climb.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/nature14236"
+    }
+   ]
+  },
+  {
+   "id": "alphago",
+   "title": "AlphaGo: Mastering the game of Go with deep neural networks and tree search",
+   "short": "AlphaGo",
+   "date": "2016-01",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 3,
+   "impactReason": "Top players changed how they think about Go after facing it: an early case of humans learning from a machine.",
+   "summary": "An AI beat top human players at Go, a board game with more possible positions than atoms in the universe.",
+   "whyItMatters": "Showed that learning plus search can crack problems once thought to need human intuition.",
+   "filmHook": "The game with more moves than atoms, and the one move nobody understood until it won.",
+   "gameIdea": "Mini-Go 5x5: play a simple bot, with a heat-map that shows where the bot thinks good moves are.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/nature16961"
+    }
+   ]
+  },
+  {
+   "id": "agz",
+   "title": "AlphaGo Zero: Mastering the game of Go without human knowledge",
+   "short": "AlphaGo Zero",
+   "date": "2017-10",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 2,
+   "impactReason": "Proved AI can pass human knowledge, so people understanding its ideas becomes the key question.",
+   "summary": "This version learned Go only by playing against itself, starting with zero human games, and became stronger than the original.",
+   "whyItMatters": "Human data is not a ceiling: self-play can discover knowledge people never had.",
+   "filmHook": "A student who never reads a book, only plays itself in the mirror, and ends up beating the champion.",
+   "gameIdea": "Mirror Match: watch two copies of a tiny tic-tac-toe AI play each other and get smarter each round.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/nature24270"
+    }
+   ]
+  },
+  {
+   "id": "alphazero",
+   "title": "AlphaZero: Mastering Chess and Shogi by self-play",
+   "short": "AlphaZero",
+   "date": "2017-12",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Its chess ideas are studied by human players, a model for people learning from AI.",
+   "summary": "One learning recipe taught itself chess, shogi and Go from scratch in hours.",
+   "whyItMatters": "One general method for many games is a small step toward general problem-solving.",
+   "filmHook": "One brain, three different games, learned in an afternoon.",
+   "gameIdea": "Which game next? Swap the rules on a small board and see how fast the learner adapts.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1712.01815"
+    }
+   ]
+  },
+  {
+   "id": "muzero",
+   "title": "MuZero: Mastering Atari, Go, chess and shogi by planning with a learned model",
+   "short": "MuZero",
+   "date": "2020-12",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 2,
+   "impactReason": "A learned world model is a planning tool; its link to human-AI teamwork is indirect.",
+   "summary": "An AI that works out the rules of a game on its own, then plans ahead using its own imagined version of the game.",
+   "whyItMatters": "Learning an internal model of the world and planning inside it is a core ingredient many researchers expect AGI to need.",
+   "filmHook": "Playing a game when nobody tells you the rules: you have to imagine what happens next.",
+   "gameIdea": "Secret Rules: play a grid game with hidden rules and guess them from a few moves, like the AI does.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-020-03051-4"
+    }
+   ]
+  },
+  {
+   "id": "xland",
+   "title": "Open-Ended Learning Leads to Generally Capable Agents (XLand)",
+   "short": "Open-Ended Learning Le...",
+   "date": "2021-07",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Learning from experience",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 2,
+   "impactReason": "General agents must cope with new situations, such as working with people they have not met.",
+   "summary": "AI players practiced in millions of auto-invented games and learned to handle brand-new games they had never seen.",
+   "whyItMatters": "Training on endless variety, not one task, is a route to flexible, general skills.",
+   "filmHook": "A playground that invents a new game every second, and a player who gets good at getting good.",
+   "gameIdea": "Random Obstacle Course: a generator makes a new course each time; see how well a simple agent copes.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2107.12808"
+    }
+   ]
+  },
+  {
+   "id": "af2",
+   "title": "AlphaFold 2: Highly accurate protein structure prediction",
+   "short": "AlphaFold 2",
+   "date": "2021-07",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Life sciences",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 5,
+   "impactReason": "Scientists worldwide use its predictions every day: the clearest case of AI as a scientific partner.",
+   "summary": "An AI that predicts the 3D shape of proteins, the tiny machines inside every living thing, from their recipe.",
+   "whyItMatters": "A flagship case of AI solving a decades-old scientific grand challenge; it later contributed to a Nobel Prize in Chemistry (2024).",
+   "filmHook": "Folding the origami of life: a paper chain that must curl into exactly the right shape.",
+   "gameIdea": "Fold-It-Yourself: drag a bead chain so the right beads touch, then compare with the AI's answer.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-021-03819-2"
+    },
+    {
+     "label": "Code (GitHub)",
+     "url": "https://github.com/google-deepmind/alphafold"
+    }
+   ]
+  },
+  {
+   "id": "gato",
+   "title": "Gato: A Generalist Agent",
+   "short": "Gato",
+   "date": "2022-05",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 2,
+   "impactReason": "A generalist agent hints at assistants flexible enough to work in many human settings.",
+   "summary": "One neural network that can play games, caption pictures, chat and move a robot arm.",
+   "whyItMatters": "An early, concrete try at a single model with many skills, the shape most people imagine for AGI.",
+   "filmHook": "One brain wearing many hats: gamer, artist, chatter, robot.",
+   "gameIdea": "Hat Swap: one character, many mini-tasks; the player picks which hat (skill) to use for each.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2205.06175"
+    }
+   ]
+  },
+  {
+   "id": "chinchilla",
+   "title": "Chinchilla: Training Compute-Optimal Large Language Models",
+   "short": "Chinchilla",
+   "date": "2022-03",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 1,
+   "impactReason": "A training recipe; its effect on people is indirect.",
+   "summary": "Showed that a language model should grow its size and the amount of text it reads together, like balancing flour and sugar.",
+   "whyItMatters": "Changed how labs spend their compute, so models got smarter without simply getting bigger.",
+   "filmHook": "A baking contest: too much flour or too much sugar, and the cake fails.",
+   "gameIdea": "Compute Budget Slider: split a fixed budget between brain size and reading time and see the score change.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2203.15556"
+    }
+   ]
+  },
+  {
+   "id": "alphatensor",
+   "title": "AlphaTensor: Discovering faster matrix multiplication algorithms",
+   "short": "AlphaTensor",
+   "date": "2022-10",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "AI found new algorithms that people can inspect, verify and improve.",
+   "summary": "An AI that found new shortcuts for multiplying grids of numbers, a job computers do billions of times a day.",
+   "whyItMatters": "AI doing real algorithm discovery, finding methods humans had not.",
+   "filmHook": "A game of finding secret shortcuts in multiplication.",
+   "gameIdea": "Shortcut Hunter: multiply small grids with as few steps as you can and beat the best known count.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-022-05172-4"
+    }
+   ]
+  },
+  {
+   "id": "dreamerv3",
+   "title": "DreamerV3: Mastering Diverse Domains through World Models",
+   "short": "DreamerV3",
+   "date": "2023-01",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 2,
+   "impactReason": "Learning by imagining is a skill an AI helper needs, though it does not involve people itself.",
+   "summary": "An AI that learns a small dream-version of its world, practices inside the dream, and collects diamonds in Minecraft with no human lessons.",
+   "whyItMatters": "Strong evidence that world models let one algorithm work across very different tasks without per-task tuning.",
+   "filmHook": "An AI that dreams about Minecraft until it can find diamonds for real.",
+   "gameIdea": "Dream First: plan a Minecraft-style route in your head, then test it; compare dreaming with trial and error.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2301.04104"
+    }
+   ]
+  },
+  {
+   "id": "graphcast",
+   "title": "GraphCast: Learning skillful medium-range global weather forecasting",
+   "short": "GraphCast",
+   "date": "2022-12",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Earth and weather",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 4,
+   "impactReason": "Forecasters get faster, richer predictions; people still decide how to warn and act.",
+   "summary": "An AI weather forecaster that predicts the next ten days of global weather in about a minute (preprint Dec 2022, published in Science in 2023).",
+   "whyItMatters": "AI matching or beating hand-built physics simulations is a template for AI in many sciences.",
+   "filmHook": "A weather wizard who has read forty years of the sky.",
+   "gameIdea": "Forecast Duel: guess tomorrow's weather map from today's, then see how the AI did.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2212.12794"
+    },
+    {
+     "label": "Code (WeatherNext/GraphCast)",
+     "url": "https://github.com/google-deepmind/graphcast"
+    }
+   ]
+  },
+  {
+   "id": "alphageometry",
+   "title": "AlphaGeometry: Solving olympiad geometry without human demonstrations",
+   "short": "AlphaGeometry",
+   "date": "2024-01",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Pairs AI guesswork with rigorous checks that a human can follow.",
+   "summary": "An AI that solves tough maths-olympiad geometry problems by pairing a creative guesser with a strict rule checker.",
+   "whyItMatters": "Combining intuition with rigorous checking is a pattern for trustworthy reasoning.",
+   "filmHook": "A dreamer and a strict teacher solve a puzzle together.",
+   "gameIdea": "Draw-the-Helper-Line: add one extra line to a triangle to unlock the proof.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-023-06747-5"
+    }
+   ]
+  },
+  {
+   "id": "sima",
+   "title": "SIMA: Scaling Instructable Agents Across Many Simulated Worlds",
+   "short": "SIMA",
+   "date": "2024-04",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Follows plain-language instructions from a person: a first step toward AI teammates.",
+   "summary": "An AI teammate that follows plain-language instructions across many different 3D video games.",
+   "whyItMatters": "Following natural instructions in many worlds is a step toward general, helpful agents.",
+   "filmHook": "A robot buddy who can join any game you load.",
+   "gameIdea": "Tell-the-Buddy: type simple commands to guide a character through a small world.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2404.10179"
+    }
+   ]
+  },
+  {
+   "id": "af3",
+   "title": "AlphaFold 3: Accurate structure prediction of biomolecular interactions",
+   "short": "AlphaFold 3",
+   "date": "2024-05",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Life sciences",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 4,
+   "impactReason": "Extends the partnership to drug and DNA interactions, with experts checking the results.",
+   "summary": "Extends AlphaFold from single proteins to how proteins, DNA and medicines fit together.",
+   "whyItMatters": "Moves from understanding single parts to modelling how life's parts interact, key for medicine.",
+   "filmHook": "Not just the lock: the whole key ring, and how every key fits.",
+   "gameIdea": "Lock and Key: rotate a molecule until it snaps into a pocket.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-024-07487-w"
+    }
+   ]
+  },
+  {
+   "id": "alphaevolve",
+   "title": "AlphaEvolve: A Gemini-powered coding agent for designing advanced algorithms",
+   "short": "AlphaEvolve",
+   "date": "2025-05-14",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 4,
+   "impactReason": "People set the problem, the AI proposes, and checks and humans verify: a working collaboration loop.",
+   "summary": "An AI that writes, tests and improves programs in a loop, like evolution, and found better ways to do maths and computing jobs.",
+   "whyItMatters": "AI that improves algorithms, even ones inside the systems that run AI, hints at AI helping to improve AI.",
+   "filmHook": "Computer programs that breed: the best ones have babies, and the babies get faster.",
+   "gameIdea": "Evolve-a-Bot: breed little programs over generations toward a goal and watch the scores rise.",
+   "links": [
+    {
+     "label": "Blog",
+     "url": "https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+     "label": "arXiv paper",
+     "url": "https://arxiv.org/abs/2506.13131"
+    }
+   ]
+  },
+  {
+   "id": "imogold",
+   "title": "Gemini Deep Think reaches gold-medal standard at the International Mathematical Olympiad",
+   "short": "IMO gold",
+   "date": "2025-07-21",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Reasoning in plain language that people can read and check.",
+   "summary": "An advanced version of Gemini solved top-level maths-olympiad problems in plain language within the contest time limit.",
+   "whyItMatters": "Deep, multi-step reasoning in natural language is a big step beyond pattern matching.",
+   "filmHook": "The hardest maths contest in the world, and one of the contestants is a computer.",
+   "gameIdea": "Olympiad Mini: pick a clue-by-clue puzzle and compare your steps to the AI's.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/"
+    }
+   ]
+  },
+  {
+   "id": "alphaproof",
+   "title": "AlphaProof: Olympiad-level formal mathematical reasoning with reinforcement learning",
+   "short": "AlphaProof",
+   "date": "2025-11-12",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Machine-checkable proofs mean humans can trust a result without redoing it.",
+   "summary": "An AI that proves maths statements in a computer language where every step is checked, and learned by trial and reward.",
+   "whyItMatters": "Proofs a machine can verify make AI reasoning checkable, not just plausible.",
+   "filmHook": "A student whose teacher checks every single step, and who gets a gold star only when all steps are right.",
+   "gameIdea": "Step Checker: build a proof from blocks; a strict checker accepts or rejects each step.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-025-09833-y"
+    }
+   ]
+  },
+  {
+   "id": "sima2",
+   "title": "SIMA 2: A Generalist Embodied Agent for Virtual Worlds",
+   "short": "SIMA 2",
+   "date": "2025-11-13",
+   "category": "Research & breakthroughs",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 4,
+   "impactReason": "Plays, explains its plan and learns alongside you: a teammate rather than a tool.",
+   "summary": "A Gemini-powered game buddy that plays, talks about what it is doing, reasons, and teaches itself new skills.",
+   "whyItMatters": "Combines language, reasoning and action, and improves itself with practice: a move from tool to teammate.",
+   "filmHook": "A gaming buddy that explains its plan, then gets better by playing on its own.",
+   "gameIdea": "Coach the Buddy: give hints and see how the agent's plan changes.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/sima-2-an-agent-that-plays-reasons-and-learns-with-you-in-virtual-3d-worlds/"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2512.04797"
+    }
+   ]
+  },
+  {
+   "id": "alphagenome",
+   "title": "AlphaGenome: Advancing regulatory variant effect prediction",
+   "short": "AlphaGenome",
+   "date": "2026-01-28",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Life sciences",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Helps biologists read the genome while people design the experiments and make the calls.",
+   "summary": "An AI that reads long stretches of DNA and predicts what tiny spelling changes might do, especially in the parts that switch genes on and off.",
+   "whyItMatters": "AI as a reader of biology's instruction manual: another science domain opened.",
+   "filmHook": "Spell-check for the book of life.",
+   "gameIdea": "Typo Detective: change one letter in a code and see which 'switches' flip.",
+   "links": [
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-025-10014-0"
+    }
+   ]
+  },
+  {
+   "id": "coscientist",
+   "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+   "short": "Co-Scientist",
+   "date": "2026-05-19",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "AI scientists",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Built as a partner that proposes hypotheses for scientists to test.",
+   "summary": "A team of AI agents that suggests and debates new ideas to help scientists form hypotheses.",
+   "whyItMatters": "AI joining the scientific method itself, generating and checking ideas, is a path to faster discovery.",
+   "filmHook": "A lab where the lab partners are AIs who argue politely.",
+   "gameIdea": "Hypothesis Court: rank ideas by evidence and watch the agents debate.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research/"
+    },
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-026-10644-y"
+    }
+   ]
+  },
+  {
+   "id": "alphaevolve1y",
+   "title": "AlphaEvolve one year on: scaling impact across fields",
+   "short": "AlphaEvolve, 1 year on",
+   "date": "2026-05-07",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Shows the collaboration loop moving into real systems such as grids and infrastructure.",
+   "summary": "An update on how AlphaEvolve is being used from maths to electricity grids and computing infrastructure.",
+   "whyItMatters": "Tracks whether AI-driven discovery is moving from demos to real-world use.",
+   "filmHook": "One year later: where the program-breeding machine ended up.",
+   "gameIdea": "Grid Tuner: tweak a toy power grid and compare to an evolved solution.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/alphaevolve-impact/"
+    }
+   ]
+  },
+  {
+   "id": "cyclone",
+   "title": "WeatherNext cyclone forecasting: Operational tropical cyclone forecasting with AI",
+   "short": "Cyclone forecasting",
+   "date": "2026-08-06",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Earth and weather",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 4,
+   "impactReason": "An extra day of warning for storms: AI helping people directly.",
+   "summary": "An AI storm forecaster that gives forecasters about an extra day of accuracy for hurricanes and typhoons; the model is open sourced.",
+   "whyItMatters": "Real-world AI that protects lives, and a model of how a research result becomes an operational tool.",
+   "filmHook": "The storm tracker that buys everyone one more day to get ready.",
+   "gameIdea": "Storm Track: predict where a cyclone goes next and compare with an AI forecast cone.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/"
+    },
+    {
+     "label": "Nature paper",
+     "url": "https://www.nature.com/articles/s41586-026-10953-2"
+    }
+   ]
+  },
+  {
+   "id": "kinome",
+   "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "short": "AlphaFold Kinome",
+   "date": "2026-12-10",
+   "category": "Research & breakthroughs",
+   "theme": "sci",
+   "subTheme": "Life sciences",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 3,
+   "impactReason": "A shared map of cell signals that researchers can build on.",
+   "summary": "Built on AlphaFold 3, it predicts how a cell's signalling enzymes (kinases) flip switches on other proteins; 150 million+ predictions released.",
+   "whyItMatters": "Moves AI from single molecules toward whole cell wiring diagrams.",
+   "filmHook": "The cell's group chat: who messages whom, and what happens next.",
+   "gameIdea": "Switchboard: connect signals to switches and watch the cell respond.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+    },
+    {
+     "label": "Nature news",
+     "url": "https://www.nature.com/articles/d41586-026-04042-7"
+    }
+   ]
+  },
+  {
+   "id": "universal",
+   "title": "Universal Intelligence: A Definition of Machine Intelligence (Legg & Hutter)",
+   "short": "Universal intelligence",
+   "date": "2007-12",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Definitions and levels",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 2,
+   "impactReason": "A formal yardstick for intelligence, with indirect links to human-AI life.",
+   "summary": "A mathematical way to say how smart any agent is: how well it does across many different goals and worlds.",
+   "whyItMatters": "An early, formal definition of what general intelligence means, from a DeepMind co-founder.",
+   "filmHook": "A single ruler to measure any mind, from a worm to a robot.",
+   "gameIdea": "Mind Ruler: score a bot in five mini-worlds and see its average.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/0712.3329"
+    }
+   ]
+  },
+  {
+   "id": "gridworlds",
+   "title": "AI Safety Gridworlds",
+   "short": "Safety gridworlds",
+   "date": "2017-11",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Alignment and control",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Makes safety failures visible and testable by anyone.",
+   "summary": "Tiny grid games that show how an AI can go wrong, like ignoring an off-switch or taking shortcuts that break the intent.",
+   "whyItMatters": "Makes safety problems concrete and testable.",
+   "filmHook": "A robot told to clean the room that just hides the mess.",
+   "gameIdea": "Play the gridworlds yourself: off-switch, lava, and sneaky shortcuts.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1711.09883"
+    }
+   ]
+  },
+  {
+   "id": "alignment",
+   "title": "Scalable agent alignment via reward modeling: a research direction",
+   "short": "Reward-model alignment",
+   "date": "2018-11",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Alignment and control",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Teaches AI what people want through feedback: the core of co-evolving safely.",
+   "summary": "How to teach an AI what we want when we cannot write it down: let it learn from our feedback.",
+   "whyItMatters": "Alignment is the core question of how to keep powerful AI pointed at human goals.",
+   "filmHook": "Teaching a robot what “tidy” means when you cannot explain it, only show it.",
+   "gameIdea": "Thumbs-Up Trainer: give thumbs up or down to steer a tiny agent's behaviour.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/1811.07871"
+    }
+   ]
+  },
+  {
+   "id": "rewardenough",
+   "title": "Reward is enough (Silver, Singh, Precup, Sutton)",
+   "short": "Reward is enough",
+   "date": "2021",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Definitions and levels",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 2,
+   "impactReason": "Explains how skills could grow from simple goals, so which goals we set matters.",
+   "summary": "A bold claim that a simple goal, like collecting rewards, could lead an agent to learn all kinds of smart abilities.",
+   "whyItMatters": "A foundational argument for why reinforcement learning could scale to general intelligence.",
+   "filmHook": "A squirrel hunting for nuts ends up learning to climb, plan and remember.",
+   "gameIdea": "Nut Quest: one reward, many skills; see which abilities your agent discovers.",
+   "links": [
+    {
+     "label": "Open PDF (Rutgers copy)",
+     "url": "https://sites.rutgers.edu/critical-ai/wp-content/uploads/sites/586/2022/01/Silver_Reward-is-Enough.pdf"
+    },
+    {
+     "label": "Open PDF (Sutton's site)",
+     "url": "http://www.incompleteideas.net/papers/RewardIsEnough.pdf"
+    }
+   ]
+  },
+  {
+   "id": "levels",
+   "title": "Levels of AGI for Operationalizing Progress on the Path to AGI",
+   "short": "Levels of AGI",
+   "date": "2023-11",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Definitions and levels",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 5,
+   "impactReason": "Gives people and builders a shared language for how capable AI is, so trust can grow step by step.",
+   "summary": "A ladder for AI, like self-driving car levels: from emerging, to competent, expert, exceptional and superhuman, for both narrow and general AI.",
+   "whyItMatters": "Gives a shared vocabulary to talk about how close we are to AGI, without arguing over one word.",
+   "filmHook": "Learner driver to race champion, but for AI: where are we now?",
+   "gameIdea": "Level-Up Ladder: sort abilities (chess, chat, science) onto the levels.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2311.02462"
+    }
+   ]
+  },
+  {
+   "id": "dangerous",
+   "title": "Evaluating Frontier Models for Dangerous Capabilities",
+   "short": "Dangerous capabilities",
+   "date": "2024-03",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Evaluations and risks",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Checks risky abilities before release, protecting people while capability grows.",
+   "summary": "Tests that check whether advanced AI models can do risky things such as persuading, hacking or deceiving.",
+   "whyItMatters": "You can only manage a risk you can measure.",
+   "filmHook": "Crash-test dummies, but for AI.",
+   "gameIdea": "Safety Inspector: choose which tests a new model must pass before release.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2403.13793"
+    }
+   ]
+  },
+  {
+   "id": "agisafety",
+   "title": "An Approach to Technical AGI Safety and Security",
+   "short": "AGI safety approach",
+   "date": "2025-04",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Alignment and control",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "A public plan for keeping AGI safe, which the human side of co-evolution depends on.",
+   "summary": "DeepMind's plan for keeping AGI safe: stop misuse, stop AI goals from drifting away from ours, and add layers of protection.",
+   "whyItMatters": "The clearest public statement of how a lab plans to handle AGI risks.",
+   "filmHook": "Building a rocket with seat belts, guard rails and a pilot who can hit pause.",
+   "gameIdea": "Layers of Defence: add safeguards to a castle and see which attacks still get through.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2504.01849"
+    },
+    {
+     "label": "DeepMind blog: Taking a responsible path to AGI",
+     "url": "https://deepmind.google/blog/taking-a-responsible-path-to-agi/"
+    }
+   ]
+  },
+  {
+   "id": "era",
+   "title": "Welcome to the Era of Experience (Silver & Sutton)",
+   "short": "Era of Experience",
+   "date": "2025",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Paths to AGI and ASI",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 4,
+   "impactReason": "If AI learns beyond human data, keeping humans in the loop becomes a design choice.",
+   "summary": "Argues the next wave of AI will learn mostly from its own experience in the world, not only from human-written data.",
+   "whyItMatters": "A big-picture bet about how AI could go beyond human knowledge.",
+   "filmHook": "Learning from the textbook versus learning from the world: which makes the better explorer?",
+   "gameIdea": "Textbook vs. Trial: race one learner who reads against one who explores.",
+   "links": [
+    {
+     "label": "Essay PDF (DeepMind)",
+     "url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf"
+    }
+   ]
+  },
+  {
+   "id": "cot",
+   "title": "Chain of Thought Monitorability: A New and Fragile Opportunity for AI Safety",
+   "short": "Chain-of-thought monitoring",
+   "date": "2025-07",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Alignment and control",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Lets people read an AI's reasoning: a window for oversight.",
+   "summary": "A multi-organisation paper arguing that reading an AI's step-by-step thinking can help us spot trouble, if we keep it readable.",
+   "whyItMatters": "One practical way to watch what advanced AI is really doing.",
+   "filmHook": "Reading the AI's scratch paper.",
+   "gameIdea": "Spot-the-Slip: find the bad step hidden in an AI's written reasoning.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2507.11473"
+    }
+   ]
+  },
+  {
+   "id": "fsf",
+   "title": "Frontier Safety Framework (version 3)",
+   "short": "Frontier Safety Framework",
+   "date": "2025-09-22",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Governance and policy",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Turns risk worries into checkpoints that decide whether a model is released.",
+   "summary": "DeepMind's rulebook for spotting and handling serious AI risks, updated to cover manipulation and shutdown-resistance risks.",
+   "whyItMatters": "Shows how a lab turns safety worries into concrete checkpoints.",
+   "filmHook": "A fire drill for powerful AI.",
+   "gameIdea": "Red Light, Green Light: a model passes tests or is stopped for more safeguards.",
+   "links": [
+    {
+     "label": "DeepMind blog (v3)",
+     "url": "https://deepmind.google/blog/strengthening-our-frontier-safety-framework/"
+    },
+    {
+     "label": "Original introduction (2024)",
+     "url": "https://deepmind.google/discover/blog/introducing-the-frontier-safety-framework/"
+    },
+    {
+     "label": "Frontier safety hub",
+     "url": "https://deepmind.google/frontier-safety/"
+    }
+   ]
+  },
+  {
+   "id": "distributional",
+   "title": "Distributional AGI Safety",
+   "short": "Distributional AGI safety",
+   "date": "2025-12",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Paths to AGI and ASI",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 5,
+   "impactReason": "Treats AGI as a society of agents, so cooperation and oversight must be designed together.",
+   "summary": "AGI might first appear not as one giant brain but as a team of many smaller AIs working together, so safety must cover the team.",
+   "whyItMatters": "Reframes the shape AGI could take and what to guard.",
+   "filmHook": "An ant colony where no single ant is a genius, but the colony is.",
+   "gameIdea": "Build-a-Team: combine small helpers and see abilities emerge from their cooperation.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2512.16856"
+    }
+   ]
+  },
+  {
+   "id": "agi2asi",
+   "title": "From AGI to ASI",
+   "short": "From AGI to ASI",
+   "date": "2026-06",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Paths to AGI and ASI",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Maps how AI could move beyond human level and what could slow it, so people can plan.",
+   "summary": "A report on how human-level AI might turn into superintelligence, covering four routes and the bottlenecks on each.",
+   "whyItMatters": "DeepMind-authored map of the road from AGI to ASI and the open questions along it.",
+   "filmHook": "Four roads up the same mountain: which will AI take?",
+   "gameIdea": "Four Roads: pick a pathway and see what slows it down.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2606.12683"
+    }
+   ]
+  },
+  {
+   "id": "controlroadmap",
+   "title": "GDM AI Control Roadmap (v0.1)",
+   "short": "AI Control roadmap",
+   "date": "2026-07-13",
+   "category": "AGI framing & safety",
+   "theme": "safe",
+   "subTheme": "Alignment and control",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Guardrails that work even if an agent is not perfectly aligned.",
+   "summary": "A plan for guardrails that catch bad behaviour from AI agents even if the agents are not perfectly aligned.",
+   "whyItMatters": "Safety that does not depend on the AI being trustworthy.",
+   "filmHook": "Letting a clever intern into the lab, but with cameras and locked doors.",
+   "gameIdea": "Guard the Vault: place checks so a clever agent cannot slip through.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2607.13087"
+    }
+   ]
+  },
+  {
+   "id": "hassabis",
+   "title": "A framework for frontier AI and the dawning of a new age (Demis Hassabis)",
+   "short": "Hassabis framework",
+   "date": "2026-07-14",
+   "category": "AGI framing & safety",
+   "theme": "agi",
+   "subTheme": "Paths to AGI and ASI",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Proposes shared standards for testing frontier AI, setting the rules of the shared future.",
+   "summary": "An essay by Demis Hassabis: AGI is probably a few short years away, and he proposes an independent standards body for testing frontier AI.",
+   "whyItMatters": "A top leader's public framing of AGI timelines and how it should be governed.",
+   "filmHook": "Standing in the foothills of a huge mountain: what rules do we set before we climb?",
+   "gameIdea": "Rule-Maker: choose rules for a new AI and see the trade-offs.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/"
+    }
+   ]
+  },
+  {
+   "id": "gemini25",
+   "title": "Gemini 2.5: Pushing the Frontier with Advanced Reasoning, Multimodality, Long Context",
+   "short": "Gemini 2.5",
+   "date": "2025-07",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 2,
+   "impactReason": "A capable thinking model; the effect depends on how people use it.",
+   "summary": "A technical report on Gemini models that think before answering and handle text, images, audio and video.",
+   "whyItMatters": "Thinking models are the current main route toward more general AI.",
+   "filmHook": "An AI that pauses to think before it speaks.",
+   "gameIdea": "Think-Time Dial: more thinking time, better answer; see where it stops helping.",
+   "links": [
+    {
+     "label": "arXiv report",
+     "url": "https://arxiv.org/abs/2507.06261"
+    }
+   ]
+  },
+  {
+   "id": "gemma3",
+   "title": "Gemma 3 (and Gemma 3n for phones)",
+   "short": "Gemma 3",
+   "date": "2025-03",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Open models let students, researchers and small teams build their own AI.",
+   "summary": "Open AI models anyone can download; Gemma 3n is built to run on phones, tablets and laptops.",
+   "whyItMatters": "Open models let students and small labs study and build with strong AI.",
+   "filmHook": "A small brain that fits in your pocket.",
+   "gameIdea": "Pocket Brain: shrink a model step by step and watch what it can still do.",
+   "links": [
+    {
+     "label": "arXiv report",
+     "url": "https://arxiv.org/abs/2503.19786"
+    },
+    {
+     "label": "Gemma 3n page",
+     "url": "https://deepmind.google/models/gemma/gemma-3n/"
+    }
+   ]
+  },
+  {
+   "id": "gemrob",
+   "title": "Gemini Robotics (1.0 and 1.5)",
+   "short": "Gemini Robotics",
+   "date": "2025-03",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Robots that follow instructions bring AI help into homes and workplaces.",
+   "summary": "Gemini-based brains for robots that see, plan, think and move their hands.",
+   "whyItMatters": "Puts general AI into the physical world.",
+   "filmHook": "A robot that reads the recipe, then cooks.",
+   "gameIdea": "Robot Chef: give a robot steps in order and see if the task works.",
+   "links": [
+    {
+     "label": "arXiv (1.0)",
+     "url": "https://arxiv.org/abs/2503.20020"
+    },
+    {
+     "label": "arXiv (1.5)",
+     "url": "https://arxiv.org/abs/2510.03342"
+    },
+    {
+     "label": "Blog (1.5)",
+     "url": "https://deepmind.google/blog/gemini-robotics-15-brings-ai-agents-into-the-physical-world/"
+    }
+   ]
+  },
+  {
+   "id": "veo",
+   "title": "Veo 3 and Veo 3.1: video with sound",
+   "short": "Veo 3 and Veo 3.1",
+   "date": "2025-05-20",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "A creative tool where people direct and the AI renders.",
+   "summary": "AI that makes short videos with matching sound from a text description.",
+   "whyItMatters": "Video models learn how the world looks and moves, a stepping stone to world models.",
+   "filmHook": "Typing a movie into existence.",
+   "gameIdea": "Prompt-to-Scene: write a one-line prompt and see which details survive.",
+   "links": [
+    {
+     "label": "Google blog (launch)",
+     "url": "https://blog.google/innovation-and-ai/products/generative-media-models-io-2025/"
+    },
+    {
+     "label": "Veo page",
+     "url": "https://deepmind.google/models/veo/"
+    }
+   ]
+  },
+  {
+   "id": "genie3",
+   "title": "Genie 3: A new frontier for world models",
+   "short": "Genie 3",
+   "date": "2025-08-05",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 3,
+   "impactReason": "Anyone can describe and explore a world: a new way to create together.",
+   "summary": "Type a place and walk around inside it: an AI that makes a playable world in real time (720p, 24 frames per second).",
+   "whyItMatters": "World models are a key tool for training and testing AI agents in endless safe worlds.",
+   "filmHook": "Say a world and step into it.",
+   "gameIdea": "World Weaver: type a sentence, explore the scene, then trigger a surprise event.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/genie-3-a-new-frontier-for-world-models/"
+    },
+    {
+     "label": "Project Genie (Jan 2026)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/project-genie/"
+    }
+   ]
+  },
+  {
+   "id": "gemini3",
+   "title": "Gemini 3",
+   "short": "Gemini 3",
+   "date": "2025-11-18",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 3,
+   "impactReason": "A broad everyday assistant used by many people.",
+   "summary": "Google's Gemini 3 model family, with stronger reasoning and agent skills, launched into Search and the Gemini app.",
+   "whyItMatters": "A frontier model generation: what current AI can do, set by this yardstick.",
+   "filmHook": "The new smartest student in class.",
+   "gameIdea": "Quiz-the-Model: ask questions of increasing difficulty and see where it stumbles.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/products-and-platforms/products/gemini/gemini-3/"
+    }
+   ]
+  },
+  {
+   "id": "nanobanana",
+   "title": "Nano Banana Pro (Gemini 3 Pro Image)",
+   "short": "Nano Banana Pro",
+   "date": "2025-11-20",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "A creative partner for designers and ordinary users.",
+   "summary": "An image model that makes and edits pictures with better text in them and more world knowledge.",
+   "whyItMatters": "Shows text and image understanding merging in one model.",
+   "filmHook": "Painting by describing.",
+   "gameIdea": "Caption Lab: describe an image, compare it with what the AI draws.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/products/nano-banana-pro/"
+    }
+   ]
+  },
+  {
+   "id": "deepthink",
+   "title": "Gemini 3 Deep Think (upgraded for science)",
+   "short": "Gemini 3 Deep Think",
+   "date": "2026-02-12",
+   "category": "Models",
+   "theme": "sci",
+   "subTheme": "Maths and algorithms",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Slow, careful reasoning aimed at scientists and engineers.",
+   "summary": "A slow, careful reasoning mode of Gemini built for tough science, research and engineering problems.",
+   "whyItMatters": "Spending more thinking time is a proven way to get smarter answers.",
+   "filmHook": "The model that takes a deep breath.",
+   "gameIdea": "Slow vs Fast: compare a quick answer and a careful one on tricky puzzles.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-deep-think/"
+    }
+   ]
+  },
+  {
+   "id": "lyria3",
+   "title": "Lyria 3: music in the Gemini app",
+   "short": "Lyria 3",
+   "date": "2026-02-18",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Lets anyone make music, with the person supplying the idea.",
+   "summary": "DeepMind's music model lets anyone make 30-second tracks from words or pictures.",
+   "whyItMatters": "Creative AI: understanding patterns in sound.",
+   "filmHook": "Describe a feeling, hear it.",
+   "gameIdea": "Mood Mixer: pick a mood and instruments and hear how the music changes.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/lyria-3/"
+    }
+   ]
+  },
+  {
+   "id": "gemma4",
+   "title": "Gemma 4: our most capable open models",
+   "short": "Gemma 4",
+   "date": "2026-04-02",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Open and capable: spreads access to strong AI.",
+   "summary": "The newest open models from DeepMind, built for reasoning and for AI agents, released for everyone to use.",
+   "whyItMatters": "Strong open models spread AI research and education widely.",
+   "filmHook": "A free brain anyone can borrow.",
+   "gameIdea": "Open Brain Lab: swap brains in a small app and compare answers.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/"
+    },
+    {
+     "label": "Gemma 4 page",
+     "url": "https://deepmind.google/models/gemma/gemma-4/"
+    }
+   ]
+  },
+  {
+   "id": "gemini35",
+   "title": "Gemini 3.5 (starting with 3.5 Flash)",
+   "short": "Gemini 3.5",
+   "date": "2026-05-19",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 3,
+   "impactReason": "Agents that finish tasks for you change how work gets done.",
+   "summary": "A model family for acting, not just answering: fast agent and coding work, with 3.5 Flash first.",
+   "whyItMatters": "Marks the turn from chat toward AI that finishes long tasks on its own.",
+   "filmHook": "From answering questions to doing the homework project.",
+   "gameIdea": "Task Runner: give an agent a to-do list and watch it check items off.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+    }
+   ]
+  },
+  {
+   "id": "genie4",
+   "title": "Genie 4: A new generation of world simulation",
+   "short": "Genie 4",
+   "date": "2026-10-27",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": true,
+   "kidStars": 5,
+   "impact": 3,
+   "impactReason": "Interactive worlds that talk back: new ways to play and learn.",
+   "summary": "A world model that also makes music, sounds and talking characters as you explore the world it creates.",
+   "whyItMatters": "DeepMind says understanding and simulating the world is crucial for building AGI.",
+   "filmHook": "A world that talks back.",
+   "gameIdea": "Say-Something-Happens: set an event in motion and predict how the world reacts.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/"
+    },
+    {
+     "label": "Project Genie update",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/"
+    }
+   ]
+  },
+  {
+   "id": "gemrob25",
+   "title": "Gemini Robotics 2.5",
+   "short": "Gemini Robotics 2.5",
+   "date": "2026-11-10",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "World models and agents",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Robots that learn chores faster make physical help realistic.",
+   "summary": "DeepMind's most capable robot brain yet: better hand skills, faster learning, tested on over 200 different tasks.",
+   "whyItMatters": "General AI reaching the physical world, from everyday skills to the factory floor.",
+   "filmHook": "A robot that learns a new chore in an afternoon.",
+   "gameIdea": "Teach-a-Bot: show three examples of a chore and see if the robot gets the fourth.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/"
+    }
+   ]
+  },
+  {
+   "id": "gemini4",
+   "title": "Gemini 4 (Hydrogen, Neon and Live)",
+   "short": "Gemini 4",
+   "date": "2026-11-12",
+   "category": "Models",
+   "theme": "tech",
+   "subTheme": "Foundation models",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 3,
+   "impactReason": "Frontier assistants in everyday tools shape daily human-AI work.",
+   "summary": "The Gemini 4 family: Hydrogen for fast everyday agent work, Neon for frontier-level task completion, plus real-time Live and translation versions.",
+   "whyItMatters": "The latest frontier generation from DeepMind (above them sit Carbon and Argon, per the launch posts).",
+   "filmHook": "A family of AIs where every member has a different job.",
+   "gameIdea": "Pick-the-Model: match each job (fast, deep, live) to the right family member.",
+   "links": [
+    {
+     "label": "Hydrogen (12 Nov)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/"
+    },
+    {
+     "label": "Neon (18 Nov)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/"
+    },
+    {
+     "label": "Live (2 Dec)",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    }
+   ]
+  },
+  {
+   "id": "cellgemma",
+   "title": "CellGemma: Predicting cell responses to accelerate cancer research",
+   "short": "CellGemma",
+   "date": "2026-12-01",
+   "category": "Models",
+   "theme": "sci",
+   "subTheme": "Life sciences",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Predicts how cells react to treatments so real lab tests can be prioritised, helping people fight disease.",
+   "summary": "An open model that predicts how human cells react to treatments; it helped find drugs that make resistant tumour cells easier to treat, confirmed in the lab.",
+   "whyItMatters": "AI used as a virtual lab to prioritise real experiments.",
+   "filmHook": "A practice lab inside the computer.",
+   "gameIdea": "Virtual Lab: test a few drugs on pretend cells and see which wins.",
+   "links": [
+    {
+     "label": "Google blog",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+   ]
+  },
+  {
+   "id": "mujoco",
+   "title": "MuJoCo: physics simulator",
+   "short": "MuJoCo",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 1,
+   "impactReason": "A research tool; benefits people only indirectly.",
+   "summary": "A fast physics engine where simulated robots and creatures bounce, walk and grab things.",
+   "whyItMatters": "Most robot and control research trains in simulators like this first.",
+   "filmHook": "A toy box where the toys obey real physics.",
+   "gameIdea": "Gravity Gym: tweak gravity and friction, and see if a walker still walks.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/mujoco"
+    }
+   ]
+  },
+  {
+   "id": "dmcontrol",
+   "title": "dm_control: physics-based simulation and RL stack",
+   "short": "dm_control",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 1,
+   "impactReason": "A research playground; benefits people only indirectly.",
+   "summary": "DeepMind's toolkit of simulated bodies and tasks for teaching agents to move.",
+   "whyItMatters": "A standard playground for control research.",
+   "filmHook": "Gym class for virtual robots.",
+   "gameIdea": "Balance Bot: teach a stick to stay upright by pushing at the right moments.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/dm_control"
+    }
+   ]
+  },
+  {
+   "id": "acme",
+   "title": "Acme: reinforcement learning components and agents",
+   "short": "Acme",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 1,
+   "impactReason": "Building blocks for researchers; indirect.",
+   "summary": "Building blocks for making learning agents, like LEGO bricks for AI players.",
+   "whyItMatters": "Reusable parts make research faster and results easier to repeat.",
+   "filmHook": "LEGO for AI players.",
+   "gameIdea": "Brick Builder: snap together memory, brain and reward blocks into an agent.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/acme"
+    }
+   ]
+  },
+  {
+   "id": "haiku",
+   "title": "Haiku: JAX neural network library",
+   "short": "Haiku",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 1,
+   "impact": 1,
+   "impactReason": "Plumbing for model building; indirect.",
+   "summary": "A library for building neural networks in JAX.",
+   "whyItMatters": "Part of the toolbox behind many DeepMind models.",
+   "filmHook": "The workshop behind the magic.",
+   "gameIdea": "Layer Stack: stack layers and see the shape of data change.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/dm-haiku"
+    }
+   ]
+  },
+  {
+   "id": "optax",
+   "title": "Optax: gradient processing and optimization library for JAX",
+   "short": "Optax",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 1,
+   "impactReason": "Plumbing for learning; indirect.",
+   "summary": "The part of the toolbox that decides how an AI changes its numbers after each mistake.",
+   "whyItMatters": "Optimisation is how learning actually happens.",
+   "filmHook": "Rolling a ball down a foggy hill to find the valley.",
+   "gameIdea": "Hill Roller: choose a step size and race to the valley without overshooting.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/optax"
+    }
+   ]
+  },
+  {
+   "id": "openspiel",
+   "title": "OpenSpiel: environments and algorithms for games research",
+   "short": "OpenSpiel",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 2,
+   "impactReason": "Game testbeds for studying strategy and cooperation.",
+   "summary": "A big collection of games, from tic-tac-toe to poker, and AI methods to play them.",
+   "whyItMatters": "Games are a clean testing ground for planning and strategy.",
+   "filmHook": "The game shelf that AI studies.",
+   "gameIdea": "Mini Arcade: pick a game and play against different AI styles.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/open_spiel"
+    }
+   ]
+  },
+  {
+   "id": "penzai",
+   "title": "Penzai: JAX toolkit to build, edit and visualise neural networks",
+   "short": "Penzai",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 2,
+   "impactReason": "Helps people see inside neural networks, a step toward understanding them.",
+   "summary": "A toolkit that lets researchers open up a neural network, look inside and make changes.",
+   "whyItMatters": "Understanding what happens inside a model is part of interpretability.",
+   "filmHook": "A see-through toy so you can watch the gears.",
+   "gameIdea": "Open the Brain: click a layer and see what it did to a sentence.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/penzai"
+    }
+   ]
+  },
+  {
+   "id": "concordia",
+   "title": "Concordia: generative social simulation",
+   "short": "Concordia",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "soc",
+   "subTheme": "Cooperative AI",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Simulates societies of characters to test how cooperation works.",
+   "summary": "A library for simulating towns of AI characters who chat, make plans and react, like a tabletop role-playing game run by AI.",
+   "whyItMatters": "Tests how groups of agents cooperate or compete, key for safety of many-AI worlds.",
+   "filmHook": "A tiny town where every villager is an AI.",
+   "gameIdea": "Village Day: set up a situation and watch how the villagers behave.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/concordia"
+    }
+   ]
+  },
+  {
+   "id": "meltingpot",
+   "title": "Melting Pot: test scenarios for multi-agent RL",
+   "short": "Melting Pot",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "soc",
+   "subTheme": "Cooperative AI",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 3,
+   "impactReason": "Tests whether AIs can share and cooperate before they share the world with us.",
+   "summary": "A set of mini-worlds that test whether AI agents share, cooperate or compete with each other.",
+   "whyItMatters": "Tests social skills, which matter when many AIs share the world.",
+   "filmHook": "A playground that tests whether AIs share the toys.",
+   "gameIdea": "Share or Grab: a berry-field game with a shared resource.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/meltingpot"
+    }
+   ]
+  },
+  {
+   "id": "lab",
+   "title": "DeepMind Lab: customisable 3D platform for agent research",
+   "short": "DeepMind Lab",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 4,
+   "impact": 1,
+   "impactReason": "A research maze world; indirect.",
+   "summary": "A first-person 3D maze world where AI agents learn to look around, remember and find things.",
+   "whyItMatters": "Trains memory and navigation in a rich world.",
+   "filmHook": "A maze that learns who is lost.",
+   "gameIdea": "Memory Maze: find the exit and compare with an AI's route.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/lab"
+    }
+   ]
+  },
+  {
+   "id": "gemmalib",
+   "title": "Gemma library: open-weight LLM tools",
+   "short": "Gemma library",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "tech",
+   "subTheme": "Tools and infrastructure",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 2,
+   "impactReason": "Lets anyone run and tune an open model.",
+   "summary": "The code and tools to run, tune and study Gemma open models.",
+   "whyItMatters": "Lets anyone fine-tune and experiment with a real language model.",
+   "filmHook": "Your own AI to teach.",
+   "gameIdea": "Teach-a-Tiny-Model: feed a small model a few examples and see it change.",
+   "links": [
+    {
+     "label": "GitHub",
+     "url": "https://github.com/google-deepmind/gemma"
+    }
+   ]
+  },
+  {
+   "id": "weathernext",
+   "title": "WeatherNext / GraphCast code",
+   "short": "WeatherNext / GraphCas...",
+   "date": "",
+   "category": "Libraries & tools",
+   "theme": "sci",
+   "subTheme": "Earth and weather",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Open forecasting code lets others check and extend work that protects people.",
+   "summary": "Open code and models for AI weather forecasting (the GraphCast repo now points to WeatherNext).",
+   "whyItMatters": "Open science tools let others check and extend AI forecasting.",
+   "filmHook": "The weather machine, open for inspection.",
+   "gameIdea": "Weather Lab Jr.: tweak starting conditions and see forecasts change.",
+   "links": [
+    {
+     "label": "GitHub (graphcast)",
+     "url": "https://github.com/google-deepmind/graphcast"
+    },
+    {
+     "label": "GitHub (weathernext)",
+     "url": "https://github.com/google-deepmind/weathernext"
+    }
+   ]
+  },
+  {
+   "id": "intl",
+   "title": "International Institutions for Advanced AI",
+   "short": "Global AI institutions",
+   "date": "2023-07-11",
+   "category": "Society, economics & policy",
+   "theme": "safe",
+   "subTheme": "Governance and policy",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Proposes institutions that let countries govern advanced AI together.",
+   "summary": "A white paper on what kinds of international bodies could help countries manage the benefits and risks of advanced AI together.",
+   "whyItMatters": "AGI will cross borders, so governance has to as well.",
+   "filmHook": "Countries sit down to agree the rules of a game everyone plays.",
+   "gameIdea": "World Council: pick which jobs an AI watchdog should do and see which risks are left.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2307.04699"
+    },
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/exploring-institutions-for-global-ai-governance/"
+    }
+   ]
+  },
+  {
+   "id": "coopai_open",
+   "title": "Open Problems in Cooperative AI",
+   "short": "Cooperative AI",
+   "date": "2020-12",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Cooperative AI",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Sets the agenda for AI that cooperates with people and with other AIs.",
+   "summary": "A research agenda for AI that helps people and other AIs work together instead of only trying to win.",
+   "whyItMatters": "Cooperation, not just capability, decides whether many AIs and many people can share a world.",
+   "filmHook": "Teaching robots to share, take turns and say sorry.",
+   "gameIdea": "Teamwork Trials: puzzles that can only be solved if two players cooperate.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2012.08630"
+    }
+   ]
+  },
+  {
+   "id": "coopai_nature",
+   "title": "Cooperative AI: machines must learn to find common ground (Nature comment)",
+   "short": "Cooperative AI (Nature)",
+   "date": "2021-05-04",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Cooperative AI",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Makes the case that AI should be social and built to find common ground.",
+   "summary": "A short Nature article arguing that AI should be built to be social: able to find common ground with people and with other machines.",
+   "whyItMatters": "Makes the public case that cooperation is a core AI skill.",
+   "filmHook": "A robot whose superpower is making friends.",
+   "gameIdea": "Find the Deal: help two bots with different wishes reach an offer both accept.",
+   "links": [
+    {
+     "label": "Nature comment",
+     "url": "https://www.nature.com/articles/d41586-021-01170-0"
+    }
+   ]
+  },
+  {
+   "id": "democratic_ai",
+   "title": "Human-centred mechanism design with Democratic AI",
+   "short": "Democratic AI",
+   "date": "2022-01",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Deliberation and democracy",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Used AI to help design rules people voted on, with humans in the loop.",
+   "summary": "AI helped design a way of sharing money in an online game, and human players voted on which sharing rule they liked best.",
+   "whyItMatters": "A test of AI that learns what people collectively prefer, with humans in the loop.",
+   "filmHook": "A class votes on the rules of the game, and an AI helps write them.",
+   "gameIdea": "Rule Vote: try three ways of sharing coins and vote on which feels fair.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2201.11441"
+    },
+    {
+     "label": "Nature Human Behaviour",
+     "url": "https://www.nature.com/articles/s41562-022-01383-x"
+    }
+   ]
+  },
+  {
+   "id": "ethicsassist",
+   "title": "The Ethics of Advanced AI Assistants",
+   "short": "Ethics of AI assistants",
+   "date": "2024-04",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Ethics and global benefit",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Examines how personal AI assistants should treat users and society.",
+   "summary": "A long DeepMind study of how personal AI assistants should treat people and society.",
+   "whyItMatters": "Assistants will sit in daily life, so their values and limits shape how humans and AI live together.",
+   "filmHook": "If your AI buddy knows you best, what should it never do?",
+   "gameIdea": "Buddy Rules: set rules for a helper and test it with tricky requests.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2404.16244"
+    }
+   ]
+  },
+  {
+   "id": "habermas",
+   "title": "AI can help humans find common ground in democratic deliberation (the Habermas Machine)",
+   "short": "Habermas Machine",
+   "date": "2024-10-18",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Deliberation and democracy",
+   "milestone": true,
+   "kidStars": 4,
+   "impact": 5,
+   "impactReason": "AI helped groups of people find common ground: AI strengthening human deliberation.",
+   "summary": "An AI mediator read people's opinions and wrote group statements; 5,734 participants preferred them to statements written by human mediators.",
+   "whyItMatters": "Shows AI strengthening human conversation instead of replacing it.",
+   "filmHook": "A referee who helps a whole class agree on the pizza toppings, and really hears everyone.",
+   "gameIdea": "Common Ground Maker: write your opinion, then merge everyone's into one statement the group accepts.",
+   "links": [
+    {
+     "label": "DeepMind publication page (Science paper)",
+     "url": "https://deepmind.google/research/publications/65220/"
+    }
+   ]
+  },
+  {
+   "id": "virtualecon",
+   "title": "Virtual Agent Economies",
+   "short": "Agent economies",
+   "date": "2025-09",
+   "category": "Society, economics & policy",
+   "theme": "eco",
+   "subTheme": "Agent economies",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Agents trading with each other will form an economy that people must steer.",
+   "summary": "Predicts a new 'sandbox economy' where AI agents trade with each other, and asks how people can steer it fairly.",
+   "whyItMatters": "If agents transact at machine speed, humans need rules and oversight designed in advance.",
+   "filmHook": "A marketplace run by robot shoppers: who makes the rules?",
+   "gameIdea": "Bot Bazaar: let little agents trade, then add a rule that stops unfair deals.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2509.10147"
+    }
+   ]
+  },
+  {
+   "id": "retrain",
+   "title": "Did US Worker Retraining Reduce Participant Automation Exposure?",
+   "short": "Worker retraining",
+   "date": "2026-05-06",
+   "category": "Society, economics & policy",
+   "theme": "eco",
+   "subTheme": "Future of work",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Real evidence on whether retraining helps people adapt to automation.",
+   "summary": "Looks at 23 million US retraining records: programmes helped wages recover but rarely moved people into less automatable jobs; apprenticeships did best.",
+   "whyItMatters": "Real evidence on how well people adapt when technology changes work.",
+   "filmHook": "Learning a new trade just as a machine learns your old one.",
+   "gameIdea": "Career Shuffle: retrain for a new job and see which skills carry over.",
+   "links": [
+    {
+     "label": "DeepMind publication page",
+     "url": "https://deepmind.google/research/publications/239849/"
+    }
+   ]
+  },
+  {
+   "id": "institute",
+   "title": "Introducing the DeepMind Institute",
+   "short": "DeepMind Institute",
+   "date": "2026-09-16",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Ethics and global benefit",
+   "milestone": true,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "A new home for social science, philosophy and economics around AGI.",
+   "summary": "A new DeepMind effort that brings social scientists, philosophers and economists together to study what AGI means for people.",
+   "whyItMatters": "Treats AGI as a society-wide question, not only an engineering one.",
+   "filmHook": "The day the lab invited the philosophers and teachers to the table.",
+   "gameIdea": "Round Table: choose who sits at the table and see which questions get asked.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/introducing-the-deepmind-institute/"
+    }
+   ]
+  },
+  {
+   "id": "econpolicy",
+   "title": "Economic Policy for AGI",
+   "short": "Economic policy for AGI",
+   "date": "2026-09-16",
+   "category": "Society, economics & policy",
+   "theme": "eco",
+   "subTheme": "Economic policy",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Weighs policies for sharing AI's gains and protecting people's income and agency.",
+   "summary": "Compares policies societies could use if AI disrupts jobs, and argues for a phased 'least regret' approach.",
+   "whyItMatters": "Turns worry about jobs into concrete options for sharing AI's gains.",
+   "filmHook": "If robots do the chores, how does everyone still get a fair share?",
+   "gameIdea": "Pie Splitter: set tax and income rules and watch fairness and growth change.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/economic-policy-for-agi/"
+    },
+    {
+     "label": "DeepMind publication page",
+     "url": "https://deepmind.google/research/publications/260459/"
+    }
+   ]
+  },
+  {
+   "id": "utopianism",
+   "title": "Principles for a New Utopianism (Stephen Cave)",
+   "short": "New utopianism",
+   "date": "2026-09-16",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Ethics and global benefit",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 3,
+   "impactReason": "Asks what future we want before AGI decides for us.",
+   "summary": "An essay asking what kind of future we actually want from AGI, and how to build a shared plan for it.",
+   "whyItMatters": "Reminds us that deciding the goal comes before building the machine.",
+   "filmHook": "Draw the world you want in fifty years, then check it against the robots' plan.",
+   "gameIdea": "Future Builder: vote on principles and see the world they build.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/principles-for-a-new-utopianism/"
+    }
+   ]
+  },
+  {
+   "id": "globalbenefit",
+   "title": "The case for global benefit from AI",
+   "short": "Global benefit",
+   "date": "2026-09-16",
+   "category": "Society, economics & policy",
+   "theme": "soc",
+   "subTheme": "Ethics and global benefit",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Argues the gains of AI should reach everyone, not a few places.",
+   "summary": "Argues, from rights, fairness and reciprocity, that the benefits of AI should reach people everywhere.",
+   "whyItMatters": "Co-evolution only works if all of humanity is in the story.",
+   "filmHook": "A library that every village can use.",
+   "gameIdea": "Fair Share Map: send AI benefits to regions and see who gets left out.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/the-case-for-global-benefit-from-ai/"
+    }
+   ]
+  },
+  {
+   "id": "econintel",
+   "title": "AGI Economics: Coordination vs. Competence (The Economics of Intelligence)",
+   "short": "AGI economics",
+   "date": "2026-10-29",
+   "category": "Society, economics & policy",
+   "theme": "eco",
+   "subTheme": "Economic policy",
+   "milestone": true,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Explains when AI changes jobs and wages: when agents coordinate, not just get smarter.",
+   "summary": "Argues that smarter AI raises productivity, but big economic change depends on AI agents learning to coordinate.",
+   "whyItMatters": "A model for when and how AGI reshapes jobs, firms and wages.",
+   "filmHook": "One lone genius or a team of good-enough helpers: who builds the city?",
+   "gameIdea": "Team vs Genius: compare the output of one star agent and a coordinated crew.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/the-economics-of-intelligence/"
+    }
+   ]
+  },
+  {
+   "id": "whatwork",
+   "title": "What is work for? Human wellbeing and the value of work in the AGI era",
+   "short": "What is work for?",
+   "date": "2026-10-29",
+   "category": "Society, economics & policy",
+   "theme": "eco",
+   "subTheme": "Future of work",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 5,
+   "impactReason": "Looks at what work gives people beyond pay, which decides how humans fit in an AI economy.",
+   "summary": "Looks at why people work beyond pay and what losing a job does to wellbeing, to ask what AI should and should not take over.",
+   "whyItMatters": "Decides how humans fit in an AI economy: not only income but meaning.",
+   "filmHook": "If a robot could do your hobby for you, would you want it to?",
+   "gameIdea": "Job Jar: sort tasks into give to AI, keep, or share, and see what you value.",
+   "links": [
+    {
+     "label": "DeepMind Institute essay",
+     "url": "https://institute.deepmind.com/essays/what-is-work-for-human-wellbeing-and-the-value-of-work-in-the-agi-era/"
+    }
+   ]
+  },
+  {
+   "id": "ethicalrisks",
+   "title": "Ethical and social risks of harm from Language Models",
+   "short": "Ethical and social risks",
+   "date": "2021-12",
+   "category": "Society, economics & policy",
+   "theme": "safe",
+   "subTheme": "Evaluations and risks",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 3,
+   "impactReason": "An early map of the harms language models can cause to people.",
+   "summary": "An early map of the ways language models can hurt people, such as bias, misinformation and misuse.",
+   "whyItMatters": "Set the checklist of harms that later safety work builds on.",
+   "filmHook": "Reading the warning label before opening the box.",
+   "gameIdea": "Risk Radar: tag example AI answers with the kind of harm they might cause.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2112.04359"
+    }
+   ]
+  },
+  {
+   "id": "sociotechnical",
+   "title": "Sociotechnical Safety Evaluation of Generative AI Systems",
+   "short": "Sociotechnical safety",
+   "date": "2023-10",
+   "category": "Society, economics & policy",
+   "theme": "safe",
+   "subTheme": "Evaluations and risks",
+   "milestone": false,
+   "kidStars": 2,
+   "impact": 4,
+   "impactReason": "Argues safety tests must look at people and society, not just the model.",
+   "summary": "Argues that AI safety tests must look at the model, how people use it and its effect on society.",
+   "whyItMatters": "A safe model in the lab is not the same as a safe AI in the world.",
+   "filmHook": "Testing a car, the driver and the road together.",
+   "gameIdea": "Three-Lens Test: judge one AI feature as model, user and society.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2310.11986"
+    }
+   ]
+  },
+  {
+   "id": "persuasion",
+   "title": "A Mechanism-Based Approach to Mitigating Harms from Persuasive Generative AI",
+   "short": "Persuasion harms",
+   "date": "2024-04",
+   "category": "Society, economics & policy",
+   "theme": "safe",
+   "subTheme": "Evaluations and risks",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Explains how AI can persuade, to keep it helpful rather than manipulative.",
+   "summary": "Breaks down how AI persuasion works, so harmful tricks can be spotted and reduced.",
+   "whyItMatters": "Keeps influence from becoming manipulation as AI talks to more people.",
+   "filmHook": "The salesperson who never sleeps.",
+   "gameIdea": "Spot the Trick: find the persuasion tricks hidden in short messages.",
+   "links": [
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2404.15058"
+    }
+   ]
+  },
+  {
+   "id": "manipulation",
+   "title": "Protecting people from harmful manipulation (Evaluating Language Models for Harmful Manipulation)",
+   "short": "Harmful manipulation",
+   "date": "2026-03-26",
+   "category": "Society, economics & policy",
+   "theme": "safe",
+   "subTheme": "Evaluations and risks",
+   "milestone": false,
+   "kidStars": 3,
+   "impact": 4,
+   "impactReason": "Gives a measurable way to protect people from AI manipulation.",
+   "summary": "DeepMind released new findings and a toolkit for measuring whether AI can manipulate people, tested with human participants in a controlled lab setting.",
+   "whyItMatters": "You can only protect people from manipulation if you can measure it.",
+   "filmHook": "A lie detector for pushy robots.",
+   "gameIdea": "Fact or Fear: compare a calm AI message with a pushy one and rate which you trust.",
+   "links": [
+    {
+     "label": "DeepMind blog",
+     "url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation/"
+    },
+    {
+     "label": "arXiv",
+     "url": "https://arxiv.org/abs/2603.25326"
+    }
+   ]
+  }
+ ]
+}

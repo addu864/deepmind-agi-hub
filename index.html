@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeepMind and AGI/ASI Research Hub</title>
+<meta name="description" content="An unofficial, kid-friendly field guide to Google DeepMind's AGI and ASI research: 83 papers, essays, models and libraries, ten big ideas, a co-evolution mind map and a film shortlist.">
+<meta name="theme-color" content="#060913">
+<meta property="og:title" content="DeepMind and AGI/ASI Research Hub">
+<meta property="og:description" content="What happens when machines become as general as we are, and then keep going? An unofficial field guide to DeepMind's AGI research.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='14' fill='%237dd3fc'/%3E%3Ccircle cx='32' cy='32' r='26' fill='none' stroke='%23ff5fd2' stroke-width='4' stroke-dasharray='6 8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="bg-stars" aria-hidden="true"></canvas>
+<header class="topbar">
+  <a class="brand" href="#/overview" aria-label="DeepMind Hub home"><span class="brand-dot"></span>DEEPMIND&nbsp;HUB</a>
+  <nav class="tabs" id="tabs" aria-label="Pages"></nav>
+  <button class="kbd-btn" id="kbd-btn" aria-label="Keyboard shortcuts" title="Keyboard shortcuts (?)">?</button>
+</header>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<main id="main" tabindex="-1"><div class="loading">Loading the hub…</div></main>
+<footer class="site-foot">
+  <div id="pager" class="pager"></div>
+  <p class="disclaimer">Unofficial fan-made research hub for learning and kids' explainers. Not affiliated with, endorsed by or speaking for Google DeepMind. Summaries, kid-explainer stars, film hooks, game ideas and impact scores are editorial judgement; follow the source links for the original work. <span id="last-updated"></span></p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog id="kbd-dialog" aria-labelledby="kbd-title">
+  <h2 id="kbd-title">Keyboard shortcuts</h2>
+  <dl>
+    <dt>← / →</dt><dd>Previous / next page</dd>
+    <dt>1 – 8</dt><dd>Jump to a page</dd>
+    <dt>/</dt><dd>Search the library</dd>
+    <dt>Esc</dt><dd>Close details or this box</dd>
+    <dt>?</dt><dd>Show this box</dd>
+  </dl>
+  <button class="btn" id="kbd-close">Close</button>
+</dialog>
+<noscript><p style="padding:2rem;color:#fff">This hub needs JavaScript to load its data files.</p></noscript>
+<script src="assets/vendor/d3.v7.min.js"></script>
+<script src="assets/js/visuals.js"></script>
+<script src="assets/js/mindmap.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
