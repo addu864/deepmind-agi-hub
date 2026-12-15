@@ -89,4 +89,10 @@ python3 -m http.server 8000     # then open http://localhost:8000
 - Research: Google DeepMind, the DeepMind Institute and co-authors, as linked on every item. All rights in the original papers, essays, figures and model names belong to their owners.
 - Visualisation: [D3.js](https://d3js.org) (ISC licence), vendored in `assets/vendor`.
 - Fonts: Space Grotesk and JetBrains Mono via Google Fonts.
-- Curated for ADDU's kids' explainer film series. Items dated 2026 were read from DeepMind, Google, DeepMind Institute, Nature and arXiv pages on 15 Dec 2026.
+- Built for the Next Gen: a kids' explainer film series for all next-gen learners. Items dated 2026 were read from DeepMind, Google, DeepMind Institute, Nature and arXiv pages on 15 Dec 2026.
+
+## Licence
+
+- **Code** (HTML, CSS, JavaScript, and the structure of this site): [MIT License](LICENSE). Vendored D3.js keeps its own ISC licence.
+- **Content:** the summaries, explanations, film hooks, game ideas and scores are the hub's own writing. The linked papers, essays, blog posts, figures, model and product names belong to their owners (Google DeepMind, publishers and co-authors) and are not covered by the MIT licence.
+- This is an **unofficial** learning project. It is **not affiliated with, endorsed by, or speaking for Google DeepMind**.

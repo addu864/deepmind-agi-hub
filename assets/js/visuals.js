@@ -59,7 +59,7 @@
       s += '<polygon class="spec" points="' + pts(sp[0]) + '" fill="' + sp[1] + '" fill-opacity="0.28" stroke="' + sp[1] + '"><animate attributeName="fill-opacity" values="0.12;0.4;0.12" dur="4.5s" begin="' + (i * 1.5) + 's" repeatCount="indefinite"/></polygon>';
     });
     s += '<text x="10" y="300" font-size="11.5" fill="#22d3ee">' + esc(v.legend[0]) + '</text><text x="10" y="316" font-size="11.5" fill="#34f5a5">' + esc(v.legend[1]) + '</text>' +
-      '<text x="510" y="20" text-anchor="end" font-size="10.5" fill="#7c88a6">' + esc(v.caveat) + '</text></svg>';
+      '<text x="510" y="20" text-anchor="end" font-size="10.5" fill="#9aa6c4">' + esc(v.caveat) + '</text></svg>';
     return s;
   }
 
@@ -107,8 +107,8 @@
     var lw = v.left.toUpperCase().split(" "), half = Math.ceil(lw.length / 2);
     s += '<text x="89" y="56" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa6c4">' + esc(lw.slice(0, half).join(" ")) + '</text>' +
       '<text x="89" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#9aa6c4">' + esc(lw.slice(half).join(" ")) + '</text>';
-    for (var i = 0; i < 5; i++) s += '<rect x="34" y="' + (92 + i * 32) + '" width="' + (110 - (i % 3) * 18) + '" height="10" rx="5" fill="#7c88a6" fill-opacity="0.6"/>';
-    s += '<text x="89" y="268" text-anchor="middle" font-size="11" fill="#7c88a6">' + esc(v.leftNote) + '</text>' +
+    for (var i = 0; i < 5; i++) s += '<rect x="34" y="' + (92 + i * 32) + '" width="' + (110 - (i % 3) * 18) + '" height="10" rx="5" fill="#9aa6c4" fill-opacity="0.6"/>';
+    s += '<text x="89" y="268" text-anchor="middle" font-size="11" fill="#9aa6c4">' + esc(v.leftNote) + '</text>' +
       '<defs><marker id="vArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#22d3ee"/></marker></defs>' +
       '<path d="M 176 155 L 214 155" stroke="#22d3ee" stroke-width="3" marker-end="url(#vArr)"/>' +
       '<rect x="226" y="30" width="280" height="250" rx="14" fill="rgba(34,211,238,0.06)" stroke="#22d3ee" stroke-opacity="0.6"/>' +

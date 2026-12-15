@@ -90,22 +90,25 @@
       '<div class="eyebrow"><span class="live-dot"></span>' + esc(I.hero.eyebrow) + '</div>' +
       '<h1 class="grad">' + esc(I.hero.title) + '</h1><p class="lede">' + esc(I.hero.lede) + '</p>' +
       '<div class="ctas"><a class="btn primary" href="#/overview?idea=01" data-tour>Start the tour ↓</a><a class="btn" style="--c:#a78bfa" href="#/mindmap">See the mind map</a><a class="btn" style="--c:#ff5fd2" href="#/library">Browse ' + items.length + ' items</a></div>' +
-      '<div class="updated">LAST UPDATED: ' + esc(D.meta.lastUpdated).toUpperCase() + ' · RESEARCH HUB FOR ADDU</div></div>' +
+      '<div class="updated">LAST UPDATED: ' + esc(D.meta.lastUpdated).toUpperCase() + ' · A RESEARCH HUB BUILT FOR THE NEXT GEN</div></div>' +
       '<div class="defs">' + I.hero.definitions.map(function (d, i) {
         return '<div class="def"><div class="eyebrow" style="--c:' + (i ? "#ff5fd2" : "#7dd3fc") + '">' + esc(d.label) + '</div><div class="q">“<span class="tw" data-text="' + esc(d.quote) + '">' + esc(d.quote) + '</span>”</div><div class="s"><a href="' + esc(d.url) + '" target="_blank" rel="noopener">' + esc(d.source) + ' ↗</a></div></div>';
       }).join("") + '</div></section>';
-    h += '<div class="stats">' + stat.map(function (s) { return '<a class="stat reveal" style="--c:' + s[2] + '" href="' + s[3] + '"><div class="v" data-n="' + s[0] + '">' + s[0] + '</div><div class="l">' + esc(s[1]) + '</div></a>'; }).join("") + '</div>';
+    h += '<div class="band band-c"><div class="stats">' + stat.map(function (s) { return '<a class="stat reveal" style="--c:' + s[2] + '" href="' + s[3] + '"><div class="v" data-n="' + s[0] + '">' + s[0] + '</div><div class="l">' + esc(s[1]) + '</div></a>'; }).join("") + '</div>';
     h += '<div class="section-title" id="ki-start"><div class="eyebrow">Ten ideas to start with</div><h2 class="grad">The field in ten pictures</h2><div class="bar"></div></div>';
-    h += '<nav class="idea-index" aria-label="Jump to an idea">' + I.panels.map(function (p) { return '<a style="--c:' + p.color + '" href="#/overview?idea=' + p.n + '"><b>' + p.n + '</b>' + esc(p.title) + '</a>'; }).join("") + '</nav>';
+    h += '<nav class="idea-index" aria-label="Jump to an idea">' + I.panels.map(function (p) { return '<a style="--c:' + p.color + '" href="#/overview?idea=' + p.n + '"><b>' + p.n + '</b>' + esc(p.title) + '</a>'; }).join("") + '</nav></div>';
+    var BANDS = ["band-a", "band-b", "band-c"];
     I.panels.forEach(function (p, i) {
+      if (i % 4 === 0) h += '<div class="band ' + BANDS[(i / 4) % 3] + '">';
       h += '<section class="ki reveal" id="idea-' + p.n + '" style="--c:' + p.color + '"><div class="ki-grid' + (i % 2 ? " rev" : "") + '"><div class="ki-vis">' + Visuals.render(p.visual) + '</div><div>' +
         '<div class="eyebrow"><span class="num">' + p.n + '</span>' + esc(p.eyebrow) + '</div><h2>' + esc(p.title) + '</h2><div class="body">' + esc(p.body) + '</div>' +
         '<div class="row">' + p.tags.map(function (t) { var tt = th(t[1]); return '<a class="tag" style="--c:' + tt.color + '" href="' + libHref({ theme: t[1] }) + '" title="Open ' + esc(tt.name) + ' in the Library">' + esc(t[0]) + '</a>'; }).join("") + '</div>' +
         '<div class="row">' + p.sources.map(function (l) { return '<a href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + ' ↗</a>'; }).join("") + '</div>' +
         '<div class="row"><a class="btn small" style="--c:' + p.color + '" href="' + itemHref(p.itemId) + '">OPEN THE ITEM →</a><a class="btn small" style="--c:' + p.color + '" href="#/mindmap?focus=' + encodeURIComponent(p.itemId) + '">ON THE MIND MAP</a><button class="share" data-share="#/overview?idea=' + p.n + '">copy link</button></div>' +
         '</div></div></section>';
+      if (i % 4 === 3 || i === I.panels.length - 1) h += '</div>';
     });
-    h += '<div class="keep reveal"><div class="eyebrow">Keep going</div><h2>Every idea above connects to more</h2><p style="color:var(--dim)">See how the papers relate to the question of human and AI co-evolution, or browse all ' + items.length + ' items.</p>' +
+    h += '<div class="keep reveal band-b"><div class="eyebrow">Keep going</div><h2>Every idea above connects to more</h2><p style="color:var(--dim)">See how the papers relate to the question of human and AI co-evolution, or browse all ' + items.length + ' items.</p>' +
       '<div class="ctas"><a class="btn" style="--c:#a78bfa" href="#/mindmap">Open the mind map</a><a class="btn" style="--c:#ff5fd2" href="#/library">Browse the library</a><a class="btn" style="--c:#34f5a5" href="#/whatsnew">What\'s new</a></div></div>';
     main.innerHTML = '<div class="page">' + h + '</div>';
     stripSmil(main);
@@ -158,7 +161,7 @@
     var initial = q.focus && byId[q.focus] ? q.focus : "habermas";
     var theme = q.theme || "all";
     var h = head("02 / Mind map", "#a78bfa", "How humans and AI co-evolve best", "Distance from the centre is each item's bearing on that question. Nodes settle into their rings with a little physics: drag them, scroll or pinch to zoom, hover or click a node to read the reason. Theme chips and the search box dim what they leave out.");
-    h += '<div class="mm-wrap"><div><div class="mm-stage" id="mm-stage"><div class="mm-tools"><button data-z="1.3" aria-label="Zoom in">+</button><button data-z="0.77" aria-label="Zoom out">−</button><button data-z="0" aria-label="Reset view">⟲</button></div></div>' +
+    h += '<div class="mm-wrap"><div><div class="mm-stage' + (window.innerWidth < 660 ? " mm-compact" : "") + '" id="mm-stage"><div class="mm-tools"><button data-z="1.3" aria-label="Zoom in">+</button><button data-z="0.77" aria-label="Zoom out">−</button><button data-z="0" aria-label="Reset view">⟲</button></div></div>' +
       '<div class="controls" style="margin-top:14px"><input class="search" id="mm-q" type="search" placeholder="Highlight: Minecraft, safety, jobs, weather…" aria-label="Highlight items on the mind map" value="' + esc(q.q || "") + '"><div class="chips" id="mm-chips"></div></div></div>' +
       '<aside class="mm-side"><div class="panel" id="mm-active" aria-live="polite"></div><div class="panel"><div class="eyebrow">How to read it</div><p style="color:var(--dim);font-size:14px;margin:8px 0 0">' + esc(D.meta.mindMap.howToRead) + '</p></div>' +
       '<div class="panel"><div class="eyebrow" style="--c:#34f5a5">Closest to the centre (impact 5)</div><div class="closest" style="margin-top:10px">' +
@@ -363,6 +366,7 @@
       cleanup.forEach(function (f) { try { f && f(); } catch (e) {} }); cleanup = [];
       document.title = "DeepMind and AGI/ASI Research Hub";
       renderTabs(pageId);
+      document.body.setAttribute("data-page", pageId);
       ({ overview: pageOverview, themes: pageThemes, mindmap: pageMindmap, library: pageLibrary, whatsnew: pageWhatsNew, films: pageFilms, timeline: pageTimeline, coverage: pageCoverage })[pageId] ?
         ({ overview: pageOverview, themes: pageThemes, mindmap: pageMindmap, library: pageLibrary, whatsnew: pageWhatsNew, films: pageFilms, timeline: pageTimeline, coverage: pageCoverage })[pageId](r.q) : pageItem(r.arg);
       if (!(pageId === "overview" && r.q.idea)) window.scrollTo({ top: 0, behavior: "auto" });
